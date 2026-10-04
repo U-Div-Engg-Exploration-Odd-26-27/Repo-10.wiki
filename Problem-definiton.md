@@ -220,6 +220,51 @@ _**Client's Objective:**_
 10.The overall machine size should not exceed approximately 500 × 500 × 600 mm.
 
 
+# _**PROBLEM DEFINATION VERSION 1.2**_
+
+“Design and develop a low-cost air-dry clay 3D printer with a maximum cost of ₹10,000, build volume of 200 × 200 × 200 mm, printing speed below 30 mm/s, layer height of 1–3 mm, nozzle diameter of 2–5 mm, power consumption below 300 W, and positioning accuracy within ±1 mm.”
+
+
+
+# _**ESTABLISH FUNCTIONS**_
+
+1.The printer should prepare the air-dry clay to the required consistency.
+
+2.The printer should store the prepared clay safely before printing.
+
+
+3.The printer should control the flow of clay during printing.
+
+4.The printer should extrude the clay through the nozzle.
+
+5.The printer should move the nozzle along the X-axis.
+
+6.The printer should move the nozzle along the Y-axis.
+
+7.The printer should move the nozzle along the Z-axis.
+
+8.The printer should deposit clay layer-by-layer according to the required shape.
+
+9.The printer should support the printed object on the print bed.
+
+10.The control system should coordinate clay extrusion and nozzle movement.
+
+11.The power system should provide electrical power to the printer components.
+
+12.The system should convert the digital 3D model into a printable toolpath.
+
+13.The system should allow the printed clay object to dry naturally.
+
+14.The system should maintain the shape and stability of the final object during drying.
+
+15.The printer should feed the clay toward the nozzle.
+
+
+# _**PROBLEM DEFINATION VERSION 1.3**_
+
+“Design and develop an air-dry clay 3D printer that can prepare, store, feed, and control the flow of clay, extrude it uniformly through a nozzle, move accurately in X, Y, and Z directions, and deposit clay layer-by-layer to form a 3D object, followed by natural drying and stabilization.”
+
+
 
 
 
