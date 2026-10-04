@@ -127,7 +127,19 @@ Print bed,
 Clay reservoir,
 Piston,
 Nozzle,
-Flexible clay tube,
+Flexible clay tube.
+
+D. Electrical requirements:
+Arduino/ESP32/STM32 controller,
+Stepper motor drivers,
+12 V/24 V power supply,
+Stepper motors,
+Limit switches,
+Connecting wires,
+Emergency stop switch,
+On/off switch.
+
+  
 
 
 
