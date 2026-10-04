@@ -160,6 +160,7 @@ _**3.3 IDENTIFYING CLIENT'S OBJECTIVES**_
 
 
 
+
 _**Client's Objective:**_
 
 
@@ -182,6 +183,20 @@ _**Client's Objective:**_
 9.To make the printer compact and easy to maintain.
 
 10.To allow the printed object to dry and stabilize naturally after printing.
+
+
+
+
+_**PROBLEM DEFINATION VERSION 1.1**_. 
+
+
+
+“Design and develop a low-cost, compact and easy-to-operate 3D printer that can deposit air-dry clay uniformly layer-by-layer to produce 3D objects with reasonable accuracy, while minimizing material wastage and allowing the printed object to dry naturally.”
+
+
+
+
+### _**IDENTIFY CONSTRAINTS**_
 
 
 
