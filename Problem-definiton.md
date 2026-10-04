@@ -113,7 +113,7 @@ Project opportunity: A compact, low-cost printer specifically designed for air-d
 
 
 2. REQUIREMENTS:
-
+Mechanical requirements:
 Aluminium/MDF/acrylic frame,
 X-axis mechanism,
 Y-axis mechanism,
