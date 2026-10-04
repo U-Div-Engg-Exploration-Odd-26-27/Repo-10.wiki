@@ -164,15 +164,27 @@ _**Client's Objective:**_
 
 
 1.To develop a low-cost 3D printer using air-dry clay.
+
 2.To avoid the use of plastic filament as the primary printing material.
+
 3.To print different 3D objects layer-by-layer.
+
 4.To provide uniform and controlled clay extrusion.
+
 5.To make the printer simple and easy to operate.
+
 6.To use easily available and affordable components.
+
 7.To achieve good dimensional accuracy for small and medium-sized objects.
+
 8.To minimize clay wastage during printing.
+
 9.To make the printer compact and easy to maintain.
+
 10.To allow the printed object to dry and stabilize naturally after printing.
+
+
+
 
 
 
