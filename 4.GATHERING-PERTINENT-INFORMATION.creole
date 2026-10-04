@@ -179,15 +179,22 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 7. Observations from local market, online market and labs.
 
 
-No.             Observation                    Brief description
-1               Clay extrusion system          Clay is stored in a container and pushed toward the nozzle using pressure.
+No.             Observation.                    Brief description.
 
-2               Syringe/ram mechanism          A piston pushes clay forward and gives controlled material flow.
 
-3               Pneumatic system               Compressed air can push clay through a pipe and nozzle.
+1               Clay extrusion system.         Clay is stored in a container and pushed toward the nozzle using pressure.
 
-4               Stepper-motor movement         Stepper motors provide controlled movement of the X, Y and Z axes.
 
-5               Different nozzle sizes         Ceramic clay printers use different nozzle diameters to control layer thickness and material flow.
+2               Syringe/ram mechanism.          A piston pushes clay forward and gives controlled material flow.
+
+
+3               Pneumatic system.               Compressed air can push clay through a pipe and nozzle.
+
+
+4               Stepper-motor movement.         Stepper motors provide controlled movement of the X, Y and Z axes.
+
+
+5               Different nozzle sizes.         Ceramic clay printers use different nozzle diameters to control layer thickness and material flow.
+
 
                                                StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm.
