@@ -3,7 +3,9 @@
 CURRENT AIR DRY CLAY 3D PRINTING METHODS SUFFER FROM SHRINKAGE CRACKING,HIGH COST,AND NOZZLE CLOOGING DUE TO PREMATURE DRYING,AS WELL AS STRUCTURAL ISSUES LIKE LAYER SLUMPING.THERE IS A NEED TO DESIGN AND DEVELOP AN AFFORDABLE, HIGHLY PRECISE 3D PRINTER THAT CAN ACCURATELY CONVERT DIGITAL 3D MODELS INTO PHYSICAL AIR-DRY CLAY OBJECTS WHILE MAINTAINING STRUCTURAL INTEGRITY DURING AND AFTER THE BUILD PROCESS.
 
 
-Question and answer
+
+
+_**QUESTIONS AND ANSWERS**_
 
 1 | How can the printer make complex clay shapes accurately? |
 
@@ -86,7 +88,10 @@ Ans -A layer height of about 1–3 mm should be maintained.
 Ans- The controller can pause the movement and clay supply and then resume the printing process.
 
 
+
+
 _**3.2 BASIC SURVEY AND REQUIREMENTS:**_
+
 
 
 _**1. BASIC SURVEY: **_
@@ -114,7 +119,10 @@ _**1. BASIC SURVEY: **_
 **Project opportunity:** A compact, low-cost printer specifically designed for air-dry clay can be developed for educational and prototype applications.
 
 
+
+
 _**2. REQUIREMENTS:**_
+
 
 _**Mechanical requirements:**_
 
@@ -132,6 +140,8 @@ Clay reservoir,
 Piston,
 Nozzle,
 Flexible clay tube.
+
+
 
 _**Electrical requirements:**_
 
