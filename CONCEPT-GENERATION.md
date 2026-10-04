@@ -2,6 +2,7 @@
 
 
 
+
 1.Prepare clay – make the clay suitable for printing.
 
 2.Store clay – hold the prepared clay before printing.
@@ -32,11 +33,20 @@
 
 
 
+
+
 <img width="1312" height="1056" alt="FUNCTIONAL TREE" src="https://github.com/user-attachments/assets/bc44e6ba-34a2-4982-a243-c8213a125f32" />
 
 
 
+
+
+
+
 # _**MORPHOLOGICAL CHART**_
+
+
+
 
 
 
