@@ -29,7 +29,9 @@
 
 
 
-## Justification for Pugh Chart Scores
+# _** Justification for Pugh Chart Scores**_
+
+
 
 The designs are compared with Design 2, which is taken as the Datum. The comparison is based on safety, ease of use, portability, use of standard components, and cost.
 
@@ -95,4 +97,4 @@ The designs are compared with Design 2, which is taken as the Datum. The compari
 
 ## Conclusion
 
-Based on the Pugh chart, Design 1 has the highest total score of **43**. Therefore, Design 1 is the most suitable alternative among the five designs based on safety, ease of use, portability, standard components, and cost. Design 4 is the second-best alternative with a total score of **21**.
+Based on the Pugh chart, Design 1 has the highest total score of **43**. Therefore, Design 1 is the most suitable alternative among the five designs based on safety, ease of use, portability, standard components, and cost. 
