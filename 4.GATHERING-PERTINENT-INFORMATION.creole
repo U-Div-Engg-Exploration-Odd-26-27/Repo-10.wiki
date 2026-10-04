@@ -60,3 +60,54 @@ Taekyeom Lee – Making a Ceramics 3D Printer Ceramics 3D Printer Project⁠�
 
 
 Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
+
+4.
+
+
+| Sl. No. | Component | Sub-components / Details | Function / Purpose |
+
+
+
+| 1 | Frame | Aluminium profiles, brackets, bolts and nuts | Provides a rigid structure and supports all printer components 
+
+
+| 2 | Clay Extrusion Unit | Syringe, piston/plunger, syringe holder, piston plate | Stores the clay and pushes it towards the nozzle |
+
+
+| 3 | Extrusion Drive | NEMA 17 stepper motor, lead screw, nut, motor coupler | Converts rotary motion of the motor into linear motion of the piston |
+
+
+| 4 | Nozzle | Metal nozzle, nozzle holder | Controls and deposits the clay in a controlled shape |
+
+
+| 5 | X-Axis Mechanism | Guide rods/linear rails, bearings, belt, pulleys, stepper motor | Moves the print head along the X-axis |
+
+
+
+| 6 | Y-Axis Mechanism | Guide rods/linear rails, bearings, belt, pulleys, stepper motor | Moves the print head along the Y-axis |
+
+
+| 7 | Z-Axis Mechanism | Lead screw, nut, guide rods, bearings, stepper motor | Provides vertical movement between the print head and platform |
+
+
+| 8 | Printing Platform | Flat build plate, platform support, levelling screws | Supports the clay model during printing |
+
+
+| 9 | Controller | Arduino board | Controls the movement and operation of the printer |
+
+
+| 10 | Motor Drivers | A4988/DRV8825 stepper motor drivers | Controls the speed and direction of the stepper motors |
+
+
+| 11 | Power Supply | DC power supply, switch, wires and connectors | Supplies electrical power to the electronic components |
+
+
+| 12 | Limit Switches | X, Y and Z end-stop switches | Detects the reference position of each axis |
+
+
+| 13 | Wiring System | Connecting wires, connectors, terminals, cable ties | Provides electrical connections between components |
+
+
+| 14 | Clay Material | Air-dry clay, water for consistency adjustment | Acts as the material used for 3D printing |
+
+
