@@ -5,7 +5,7 @@ CURRENT AIR DRY CLAY 3D PRINTING METHODS SUFFER FROM SHRINKAGE CRACKING,HIGH COS
 
 
 
-_**QUESTIONS AND ANSWERS**_
+# _**QUESTIONS AND ANSWERS**_
 
 1 | How can the printer make complex clay shapes accurately? |
 
@@ -90,7 +90,7 @@ Ans- The controller can pause the movement and clay supply and then resume the p
 
 
 
-_**3.2 BASIC SURVEY AND REQUIREMENTS:**_
+# _**3.2 BASIC SURVEY AND REQUIREMENTS:**_
 
 
 
@@ -156,7 +156,7 @@ On/off switch.
 
   
 
-_**3.3 IDENTIFYING CLIENT'S OBJECTIVES**_
+# _**3.3 IDENTIFYING CLIENT'S OBJECTIVES**_
 
 
 
@@ -187,7 +187,7 @@ _**Client's Objective:**_
 
 
 
-_**PROBLEM DEFINATION VERSION 1.1**_. 
+# _**PROBLEM DEFINATION VERSION 1.1**_. 
 
 
 
@@ -196,7 +196,7 @@ _**PROBLEM DEFINATION VERSION 1.1**_.
 
 
 
-####### _**IDENTIFY CONSTRAINTS**_
+#  _**IDENTIFY CONSTRAINTS**_
 
 
 
