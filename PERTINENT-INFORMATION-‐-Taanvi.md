@@ -38,3 +38,19 @@ Unfired air-dry prints remain highly susceptible to ambient moisture and physica
  5. Niche Community Knowledge & Troubleshooting Logs
 
  • Specialized Digital Spaces: Skip general FDM 3D printing forums. Focus search parameters entirely on targeted communities such as r/Ceramic3Dprinting, the Wikifactory Ceramic 3D Printing Hub, and dedicated open-source paste groups to find troubleshooting logs regarding nozzle clogs, layer separation, and air bubble management
+
+
+
+2.
+
+
+
+Existing solutions for 3D printing with air-dry clay sit at the intersection of liquid deposition modeling (LDM) and dense paste extrusion. Because air-dry clay contains organic or synthetic binding fibers (such as cellulose) and volatile or sticky chemical compounds (such as PVA glue), its behavior deviates significantly from traditional kiln-fired earthen pottery clays. This document outlines the primary technological solutions currently deployed in the field, categorized into turnkey commercial systems, modular component retrofits, and open-source DIY solutions
+
+1. Ready-to-Use Commercial LDM Printers These industrial and consumer systems are built out-of-the-box for handling heavy, viscous fluids and pastes. While often marketed for ceramic pottery clay, they serve as excellent platforms for polymer and air-dry clay formulations with adjusted slicer profiles.
+
+ • Tronxy Moore 2 Pro: A popular desktop Cartesian paste printer that circumvents the need for compressed air. It relies on a heavy-duty electric motor-driven putter (linear actuator) coupled with a direct screw-driven extrusion toolhead. This mechanical layout delivers exceptional extrusion pressure control, essential for handling high-viscosity air-dry clay lines precisely without line-break failures. 
+
+• Delta WASP Clay Series: The Delta WASP 40100 and similar units utilize high-pressure pneumatic tanks (air compressors) to drive raw clay from a sealed aluminum storage tank down through a high-flex continuous feed hose into their proprietary LDM 3.0 auger extruders. The internal rotating screw breaks down microscopic air bubbles and regulates flow directly at the nozzle tip, facilitating long, uninterrupted structural print layers.
+
+ • 3D Potter Bot Series: These machines entirely skip external pneumatic hoses and compressed air. Instead, they mount a massive, direct-drive heavy-duty syringe barrel right onto the printer's rigid gantry framework. A high-torque stepper motor physically pushes a plunger downward, ensuring thick air-dry mixtures extrude smoothly without encountering line friction or hose clogs.
