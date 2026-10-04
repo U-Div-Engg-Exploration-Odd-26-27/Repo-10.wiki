@@ -111,6 +111,33 @@ Cost observation: A simple piston-based system can be developed as a low-cost al
 
 Project opportunity: A compact, low-cost printer specifically designed for air-dry clay can be developed for educational and prototype applications.
 
+
+2. REQUIREMENTS:
+
+Aluminium/MDF/acrylic frame
+X-axis mechanism
+Y-axis mechanism
+Z-axis mechanism
+Linear rods/rails
+Lead screws
+Couplers
+Stepper motors
+Motor brackets
+Print bed
+Clay reservoir
+Piston
+Nozzle
+Flexible clay tube
+D. Electrical requirements
+Arduino/ESP32/STM32 controller
+Stepper motor drivers
+12 V/24 V power supply
+Stepper motors
+Limit switches
+Connecting wires
+Emergency stop switch
+On/off switch
+
   
 
 
