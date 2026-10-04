@@ -1,22 +1,29 @@
 Question 1: What kind of information sources are to be searched?   
 
+We searched information from different sources such as research papers, websites, YouTube videos, 3D printing blogs, product manuals, and existing clay 3D printer designs. We mainly focused on information about the clay extrusion mechanism, piston and lead screw mechanisms, nozzle design, stepper motors, Arduino control, print-head movement, print-platform movement, frame construction, and suitable air-dry clay materials. We also studied existing clay 3D printers to understand their working, construction, advantages, and limitations.
 
-Search ceramic and paste 3D printing research on GitHub, Wikifactory, and ceramic RepRap forums for pneumatic dispenser designs. Review academic papers on IEEE and ScienceDirect to understand non-Newtonian fluid dynamics and rheology of moist air-dry clay. Browse video build logs on YouTube and Instructables covering pneumatic paste extruders and auger-screw clay printers. Search patent databases like Google Patents for continuous clay feeding mechanisms and pressure-regulated valve controls. Scout local pottery workshops, medical supply stores for syringes, and online pneumatic hardware suppliers for tubing and fittings.     
+
+2.
+
+Some existing solutions for 3D printing with clay include commercial ceramic 3D printers, syringe-based clay extrusion systems, piston-driven extrusion systems, and screw-based extrusion mechanisms. These printers use a controlled mechanism to push soft clay through a nozzle and deposit it layer by layer. Some designs use a moving print head, while others move the printing platform. Commercial printers provide good accuracy and reliability but can be expensive. DIY clay printers made using Arduino, stepper motors, lead screws, and simple mechanical parts are more affordable and suitable for small-scale projects. These existing solutions can be studied and modified to develop a simple and low-cost air-dry clay 3D printer.
 
 
-Question 2: What are the existing solutions to the problem? 
+3.
 
- Commercial clay 3D printers, such as WASP Clay models, use high-pressure air canisters paired with mechanical auger screw extruders. Syringe-based DIY paste extruders use direct linear stepper actuators to mechanically push plungers filled with viscous clay. Dual-stage systems use regulated compressed air to force clay through tubing into a compact toolhead auger for flow control. Peristaltic pump systems squeeze flexible silicone tubing to continuously transfer thick clay slurry without air contamination. Pneumatic-only dispensing systems push clay through tapered nozzles solely via compressed air regulated by solenoid valves.
-
-Question 3: Have you gone through any DIY projects?
-
-   
-I examined open-source ceramic 3D printer designs by Jonathan Keep to learn clay preparation and fluid-deposition dynamics. I studied pneumatic paste extruder builds on Instructables using large 60–100 ml syringes driven by lead screws. I reviewed 3D clay dispensing setups on YouTube to see how hobbyists convert standard Cartesian frames for heavy wet payloads. I explored Arduino and Adafruit forums for code and circuits that synchronize air solenoid valves with G-code commands. Across more than 15 DIY paste-dispensing build logs, I analyzed solutions for air bubbles, nozzle clogging, and slump deformation.  
-
- Question 4: What components & sub-components are needed for your project?  
-
- The motion system needs high-torque NEMA 17 or NEMA 23 stepper motors, reinforced timing belts, and stiff linear guide rails. The clay delivery system requires an airtight cartridge or syringe, high-pressure polyurethane tubing, and a stepped dispensing nozzle. The pneumatic stage comprises a mini air compressor, an adjustable pressure regulator with a gauge, and an electronic solenoid valve. The structural bed demands a rigid aluminum or glass plate covered with plaster or porous wood for moisture absorption. The electronics package includes an Arduino or 32-bit control board, motor drivers, a 12V/24V power supply, and relay modules for valve actuation.
-
-Question 5: How to ensure the information collected is recent enough?   
-
-Restrict search parameters across Google Scholar and technical forums to articles and build logs published within the last 24 months. Verify that ceramic slicing plugins and custom paste-extrusion firmware profiles have active commits and user support. Check pneumatic component supplier catalogs to confirm that specified miniature air regulators and solenoid valves are in current production. Watch recent ceramic 3D printing demonstrations on YouTube to compare the latest nozzle diameters and clay-slumping benchmarks. Consult active DIY paste-printing forums to ensure recommended clay-to-water ratios and deflation techniques reflect tested practices.   
+Yes, we went through several DIY projects related to clay and ceramic 3D printers. We studied projects that used different methods for pushing clay through the nozzle, such as syringe, piston, air-pressure, and screw/auger mechanisms. We also looked at DIY printers made using Arduino, stepper motors, lead screws, aluminium frames, and modified FDM printers. These projects helped us understand how clay is supplied, how the print head moves, and how the clay is deposited layer by layer. We compared different designs to identify ideas that could be simplified and used for our own air-dry clay 3D printer. Some of the projects we referred to include RepRap ceramic extrusion, Jonathan Keep's ceramic printer, DIY ceramic printers, and open-source clay extrusion systems.
+15 webpages/projects you can list as references:
+RepRap – Ceramic Extrusion RepRap Ceramic Extrusion⁠�
+Jonathan Keep – Build Your Own Ceramic Delta 3D Printer Ceramic Delta 3D Printer⁠�
+Luke Arnone – Ceramic 3D Printer Ceramic 3D Printer Project⁠�
+Fab Academy – Ceramic 3D Printer JANQ TANJANQ Ceramic 3D Printer⁠�
+FabLabbers – Making a Clay Printer Making a Clay Printer⁠�
+JetClay – Open Source Clay Extrusion System JetClay Extrusion System⁠�
+Bryan Cera – Mechanical Paste Extruder Bryan Cera Open Projects⁠�
+Willys Garage Norway – DIY Ceramics 3D Printer DIY Ceramics 3D Printer Extruder Experiments⁠�
+Hackaday – Clay Printer Keeps It Simple Clay 3D Printer Keeps It Simple⁠�
+SparkFun – Ceramic 3D Printer Experiment Great Ceramic 3D Printer Experiment⁠�
+Cults3D – Getting Started With Ceramic 3D Printing 3D Printing in Ceramics⁠�
+Carina Kristensen – 3D Clay Printer Final Project 3D Clay Printer Final Project⁠�
+Tom Mahota – Ceramic 3D Printer Project Ceramic 3D Printer Project⁠�
+Taekyeom Lee – Making a Ceramics 3D Printer Ceramics 3D Printer Project⁠�
+Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
