@@ -86,3 +86,35 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 | 18 | — | Couplers | Connect the stepper motor shaft to the lead screw. |
 | 19 | — | Bearings | Support rotating shafts and allow smooth rotation. |
 | 20 | — | Air-Dry Ceramic Clay | Acts as the printing material used to create the final object. |
+
+
+
+
+
+
+## Cost Estimation for an Existing Solution
+
+For comparison, we considered a small student-built Cartesian/piston clay 3D printer instead of an expensive industrial printer. The estimated cost of the main components is given below.
+
+| Sl. No. | Component | Qty. | Approx. Cost (₹) |
+|---|---|---:|---:|
+| 1 | Arduino Mega / Controller | 1 | 900 |
+| 2 | NEMA 17 Stepper Motors | 4 | 2,400 |
+| 3 | Stepper Motor Drivers | 4 | 600 |
+| 4 | Power Supply | 1 | 1,000 |
+| 5 | Aluminium/PVC Frame Material | 1 set | 2,500 |
+| 6 | Linear Rods/Rails | 1 set | 1,500 |
+| 7 | Linear Bearings | 1 set | 800 |
+| 8 | GT2 Belts and Pulleys | 1 set | 500 |
+| 9 | Lead Screws and Nuts | 2 | 800 |
+| 10 | Couplers and Bearings | 1 set | 500 |
+| 11 | Limit Switches | 3 | 150 |
+| 12 | Syringe/Clay Reservoir | 1 | 300 |
+| 13 | Piston/Plunger Mechanism | 1 | 500 |
+| 14 | Clay Extrusion Nozzle | 1 set | 300 |
+| 15 | Flexible Tube/Fittings | 1 set | 300 |
+| 16 | Printing Platform | 1 | 500 |
+| 17 | Wires/Connectors/Screws | 1 set | 700 |
+| 18 | Air-Dry Ceramic Clay | Initial quantity | 500 |
+| 19 | Miscellaneous/3D-Printed Parts | — | 1,000 |
+| | **Estimated Total** | | **₹15,250** |
