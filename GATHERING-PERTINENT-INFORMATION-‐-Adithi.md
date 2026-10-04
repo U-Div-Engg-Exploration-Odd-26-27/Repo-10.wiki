@@ -62,3 +62,27 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 
 
 
+# _**4.What components and sub-components are needed?**_
+
+| Sl. No. | Electronics | Mechanical | Function / Working Principle |
+|---|---|---|---|
+| 1 | Arduino Mega / Controller | — | Controls the complete printing process according to the G-code. |
+| 2 | Stepper Motor Drivers | — | Control the direction and speed of the stepper motors. |
+| 3 | NEMA 17 Stepper Motors | — | Provide accurate movement to the X, Y, Z axes and extrusion system. |
+| 4 | Power Supply | — | Provides electrical power to the controller, drivers and motors. |
+| 5 | Limit Switches | — | Detect the home position of each axis. |
+| 6 | LCD / Control Interface | — | Allows the operator to control and monitor the printer. |
+| 7 | — | Aluminium/PVC Frame | Provides a rigid and stable structure for the printer. |
+| 8 | — | Linear Rods/Rails | Guide the movement of the print head or printing platform. |
+| 9 | — | Linear Bearings | Reduce friction and provide smooth linear movement. |
+| 10 | — | GT2 Belt and Pulleys | Transfer rotary motion from the motor into linear motion. |
+| 11 | — | Lead Screw and Nut | Convert rotary motor motion into precise linear movement. |
+| 12 | — | Clay Container/Syringe | Stores the air-dry clay before extrusion. |
+| 13 | — | Piston/Plunger | Pushes the clay towards the nozzle. |
+| 14 | — | Extrusion Screw/Auger | Pushes and controls the continuous flow of clay. |
+| 15 | — | Nozzle | Controls the diameter and shape of the deposited clay. |
+| 16 | — | Flexible Tube | Transfers clay from the reservoir to the print head. |
+| 17 | — | Printing Platform | Supports the object during printing. |
+| 18 | — | Couplers | Connect the stepper motor shaft to the lead screw. |
+| 19 | — | Bearings | Support rotating shafts and allow smooth rotation. |
+| 20 | — | Air-Dry Ceramic Clay | Acts as the printing material used to create the final object. |
