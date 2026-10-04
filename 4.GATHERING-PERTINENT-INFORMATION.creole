@@ -62,16 +62,16 @@ Industrial ceramic 3D printers – use controlled material deposition to build c
 
 3. 15 websites.
 
-NO.            Website.           Information usefull for project.
+NO.              Website.             Information usefull for project.
 
 
-1.            Instructables.      DIY 3D-printer projects.
+1.              Instructables.         DIY 3D-printer projects.
 
 
-2.            Thingiverse.        3D-printer designs and models.
+2.              Thingiverse.           3D-printer designs and models.
 
 
-3.            Printables.         Open-source 3D-printer desings.
+3.              Printables.            Open-source 3D-printer desings.
 
 
-4.            Makerworld.         3D-printer projects.
+4.              Makerworld.            3D-printer projects.
