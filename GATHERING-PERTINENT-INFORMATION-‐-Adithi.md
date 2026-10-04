@@ -1,4 +1,4 @@
-# _**WHAT KIND OF INFORMATION SOURCE ARE TO BE SEARCHED?**_
+# _**1.WHAT KIND OF INFORMATION SOURCE ARE TO BE SEARCHED?**_
 
 For our ceramic air-dry clay 3D printer project, we searched different sources to understand the construction, working principle, components, extrusion mechanisms and existing solutions. The following sources are useful:
 
@@ -38,6 +38,27 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 | 5 | Hybrid Clay 3D Printer (Clay + Water) | Clay and water are mixed in a chamber and the mixture is extruded through a nozzle. | Allows adjustment of clay consistency during printing |
 
 
+
+# _**3 . Have you gone through any DIY projects?**_
+
+
+| Sl. No. | Website / Resource | Information Collected |
+|---|---|---|
+| 1 | https://www.eazao.com/blog/ceramic-3d-printing-clay-preparation-tutorial/ | Syringe, piston, clay preparation and extrusion |
+| 2 | https://reprap.org/wiki/Ceramic_Extrusion?utm_source=chatgpt.com | Experimental clay extruders |
+| 3 | https://share.google/MxwK55TB69WQXUnFT | Paste and syringe-based extrusion |
+| 4 | https://share.google/vyz9kp4H7EgUeTKGt | Converting an FDM printer to clay printing |
+| 5 | https://share.google/c0QjS2RtIUaRr8Wbw | Clay, extrusion and printing parameters |
+| 6 | https://share.google/GyViJ1mSZw4NaVKzJ | Electric and pneumatic clay extrusion |
+| 7 | Unfold Ceramic 3D Printing | Open-source ceramic 3D printing |
+| 8 | Jonathan Keep – Clay 3D Printing | Clay consistency, layer height and nozzle studies |
+| 9 | StoneFlower 3D Printers | Clay printer and extrusion systems |
+| 10 | StoneFlower Clay Printer | Ram and auger extrusion mechanisms |
+| 11 | WASP Clay 3D Printing | Commercial clay 3D printing |
+| 12 | Delta WASP 2040 Clay | Delta architecture and clay extrusion |
+| 13 | 3D PotterBot Clay Printers | Commercial clay 3D printers |
+| 14 | Ceramic Extrusion Research Review | Ceramic paste extrusion research |
+| 15 | Ceramic Clay Printing Parameter Study | Plunger feeding, water content and printing parameters |
 
 
 
