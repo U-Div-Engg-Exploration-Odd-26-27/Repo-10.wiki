@@ -50,15 +50,15 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 | 4 | https://share.google/vyz9kp4H7EgUeTKGt | Converting an FDM printer to clay printing |
 | 5 | https://share.google/c0QjS2RtIUaRr8Wbw | Clay, extrusion and printing parameters |
 | 6 | https://share.google/GyViJ1mSZw4NaVKzJ | Electric and pneumatic clay extrusion |
-| 7 | Unfold Ceramic 3D Printing | Open-source ceramic 3D printing |
-| 8 | Jonathan Keep – Clay 3D Printing | Clay consistency, layer height and nozzle studies |
-| 9 | StoneFlower 3D Printers | Clay printer and extrusion systems |
-| 10 | StoneFlower Clay Printer | Ram and auger extrusion mechanisms |
-| 11 | WASP Clay 3D Printing | Commercial clay 3D printing |
-| 12 | Delta WASP 2040 Clay | Delta architecture and clay extrusion |
-| 13 | 3D PotterBot Clay Printers | Commercial clay 3D printers |
-| 14 | Ceramic Extrusion Research Review | Ceramic paste extrusion research |
-| 15 | Ceramic Clay Printing Parameter Study | Plunger feeding, water content and printing parameters |
+| 7 | https://jetclay.com/open-source-technology | Open-source ceramic 3D printing |
+| 8 | http://wikifactory.com/@jonathankeep/stories/nozzle-size-layer-height-print-speed-and-material-consistency-for-clay-3d-printing| Clay layer height and nozzle studies consistency |
+| 9 |  https://share.google/JCxqWvqK7NRTZnO5T| Clay printer and extrusion system |
+| 10 | https://share.google/FaLBbwbdRuWOkuQHs| Ram and auger extrusion mechanisms |
+| 11 | https://share.google/fCrSh37Au0ajyqmAg| Commercial clay 3D printing |
+| 12 | https://share.google/HuAxmcAf7hpNzuGnb| Delta architecture and clay extrusion |
+| 13 | https://share.google/K0sds7k5IAZD9Qx7Z | Commercial clay 3D printers |
+| 14 | https://share.google/igD4gVa5lmogl46T9 | Ceramic paste extrusion research |
+| 15 | https://share.google/qMKMLVHMLWsO4nLBD| Plunger feeding, water content and printing parameters |
 
 
 
