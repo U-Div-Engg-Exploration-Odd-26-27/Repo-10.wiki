@@ -239,3 +239,42 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 "https://github.com/user-attachments/assets/a7ca3cda-139d-4462-9535-8072bce5e83c" />
 
 
+7.
+
+
+## Observations from Local Market, Online Market and College Labs
+
+| Sl. No. | Place / Source Observed | Observation | Brief Description | Usefulness for Our Project |
+
+| 1 | Online Market | Clay extrusion using piston | A piston pushes the clay through a nozzle to deposit the clay layer by layer. | We can use a piston mechanism for simple and controlled clay extrusion. |
+| 2 | College Lab | Stepper motor and lead screw | A stepper motor rotates the lead screw and produces controlled linear movement. | It can be used to push the piston and control the clay flow. |
+| 3 | Local Market | Different nozzle sizes | Different nozzle sizes are available for controlling the thickness of material coming out. | We can select a suitable nozzle according to the required clay thickness. |
+| 4 | Online Market | 3D printer frame | Existing 3D printers use a rigid frame to support the motors, guide rails and printing system. | We can make a strong and simple frame for our clay printer. |
+| 5 | College Lab | Linear guide mechanism | Guide rods and linear bearings are used to provide smooth movement of the print head or platform. | It can help us achieve smooth and accurate printing movement. |
+| 6 | Local Market | Clay and ceramic materials | Different types of clay are available with different levels of softness and moisture. | We can select suitable air-dry clay that can be easily extruded through the nozzle. |
+| 7 | Online Market | Existing clay 3D printers | Commercial clay printers deposit clay layer by layer using an extrusion system. | These printers helped us understand the overall construction and working of our proposed printer. |
+
+
+8.
+
+## Cost Estimation for Existing Solution
+
+| Sl. No. | Component / Material | Quantity | Approx. Cost (₹) |
+|---|---|---:|---:|
+| 1 | Arduino Mega | 1 | 800 |
+| 2 | Stepper Motor | 4 | 1,600 |
+| 3 | Motor Driver | 4 | 400 |
+| 4 | Lead Screw and Nut | 2 | 600 |
+| 5 | Syringe / Piston Assembly | 1 | 500 |
+| 6 | Nozzle | 2 | 200 |
+| 7 | Linear Guide Rods | 4 | 800 |
+| 8 | Aluminium Frame | 1 set | 2,500 |
+| 9 | Power Supply | 1 | 700 |
+| 10 | Limit Switches and Wires | 1 set | 300 |
+| 11 | Control Display | 1 | 400 |
+| 12 | Air-Dry Clay | 2 kg | 400 |
+| 13 | Screws, Nuts and Couplings | 1 set | 500 |
+| 14 | Printing Bed | 1 | 400 |
+|  | **Total Estimated Cost** |  | **₹10,100** |
+
+
