@@ -1,4 +1,6 @@
 Question 1: What kind of information sources are to be searched?   
+
+
 Search ceramic and paste 3D printing research on GitHub, Wikifactory, and ceramic RepRap forums for pneumatic dispenser designs. Review academic papers on IEEE and ScienceDirect to understand non-Newtonian fluid dynamics and rheology of moist air-dry clay. Browse video build logs on YouTube and Instructables covering pneumatic paste extruders and auger-screw clay printers. Search patent databases like Google Patents for continuous clay feeding mechanisms and pressure-regulated valve controls. Scout local pottery workshops, medical supply stores for syringes, and online pneumatic hardware suppliers for tubing and fittings.     
 
 
