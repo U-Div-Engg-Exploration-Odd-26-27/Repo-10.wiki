@@ -16,6 +16,12 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 
 **Manufacturer websites** – To study commercial printers such as WASP, CERAMBOT, StoneFlower and 3D Potter.
 
+**Online component stores **– To estimate the cost and availability of motors, electronics, lead screws, bearings and other components.
+
+**Local electronics and mechanical shops** – To check the availability and approximate prices of components.
+
+**College laboratories** – To observe 3D printers, motors, Arduino boards and mechanical systems.
+
 
 
 
@@ -37,11 +43,5 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 
 
 
-
-**Online component stores **– To estimate the cost and availability of motors, electronics, lead screws, bearings and other components.
-
-**Local electronics and mechanical shops** – To check the availability and approximate prices of components.
-
-**College laboratories** – To observe 3D printers, motors, Arduino boards and mechanical systems.
 
 
