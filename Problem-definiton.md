@@ -86,35 +86,38 @@ Ans -A layer height of about 1–3 mm should be maintained.
 Ans- The controller can pause the movement and clay supply and then resume the printing process.
 
 
-3.2 BASIC SURVEY AND REQUIREMENTS:
-
-1. BASIC SURVEY: 
-Material: Air-dry clay + controlled amount of water.
-
-Clay consistency: Clay should be soft enough to flow but stiff enough to hold its shape.
-
-Feeding method: Piston/syringe, screw/auger, or compressed-air system.
-
-Extrusion: Continuous and uniform clay flow.
-
-Nozzle: Suitable diameter according to required detail.
-
-Motion system: X-Y-Z movement is required to deposit clay accurately.
-
-Control system: A microcontroller controls motors and the extrusion process.
-
-Printing problem: Excessive water can cause the deposited clay to lose its shape.
-
-Drying problem: Uneven or rapid drying can cause cracks or deformation.
-
-Cost observation: A simple piston-based system can be developed as a low-cost alternative to complex commercial clay printers.
-
-Project opportunity: A compact, low-cost printer specifically designed for air-dry clay can be developed for educational and prototype applications.
+_**3.2 BASIC SURVEY AND REQUIREMENTS:**_
 
 
-2. REQUIREMENTS:
+_**1. BASIC SURVEY: **_
+
+**Material:** Air-dry clay + controlled amount of water.
+
+**Clay consistency:** Clay should be soft enough to flow but stiff enough to hold its shape.
+
+**Feeding method:** Piston/syringe, screw/auger, or compressed-air system.
+
+**Extrusion:** Continuous and uniform clay flow.
+
+**Nozzle:** Suitable diameter according to required detail.
+
+**Motion system:** X-Y-Z movement is required to deposit clay accurately.
+
+**Control system:** A microcontroller controls motors and the extrusion process.
+
+**Printing problem:** Excessive water can cause the deposited clay to lose its shape.
+
+**Drying problem**: Uneven or rapid drying can cause cracks or deformation.
+
+**Cost observation: **A simple piston-based system can be developed as a low-cost alternative to complex commercial clay printers.
+
+**Project opportunity:** A compact, low-cost printer specifically designed for air-dry clay can be developed for educational and prototype applications.
+
+
+_**2. REQUIREMENTS:**_
 
 _**Mechanical requirements:**_
+
 Aluminium/MDF/acrylic frame,
 X-axis mechanism,
 Y-axis mechanism,
