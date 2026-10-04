@@ -1,4 +1,4 @@
-1. What kind of information sources are to be searched?
+1.What kind of information sources are to be searched?
 
 
    For our air-dry clay 3d printer,we should search for information about:
@@ -14,6 +14,56 @@
 
 
    -Types of nozzles used for clay printing.
+
+3.Have you gone through any DIY projects? List at least 15 portals/websites.
+No.
+Website / Portal
+Information useful for project
+1
+Instructables
+DIY 3D-printer projects
+2
+Thingiverse
+3D-printer designs and models
+3
+Printables
+Open-source 3D-printer designs
+4
+MakerWorld
+3D-printer projects
+5
+GitHub
+Open-source printer designs/code
+6
+YouTube
+Clay/ceramic 3D-printing demonstrations
+7
+Arduino
+Controller and electronics information
+8
+All3DP
+3D-printing technology
+9
+Hackaday
+DIY engineering projects
+10
+Make:
+Maker and 3D-printing projects
+11
+RepRap
+Open-source 3D-printer designs
+12
+GrabCAD
+CAD models and mechanical designs
+13
+ResearchGate
+Research papers on ceramic 3D printing
+14
+ScienceDirect
+Research on ceramic additive manufacturing
+15
+Google Patents
+Patents related to clay/ceramic 3D printers
 
 
    -X, Y and Z axis movement mechanisms.
@@ -59,3 +109,4 @@ Peristaltic pump system – rollers push the clay through flexible tubing.
 
 
 Industrial ceramic 3D printers – use controlled material deposition to build ceramic objects layer by layer.
+
