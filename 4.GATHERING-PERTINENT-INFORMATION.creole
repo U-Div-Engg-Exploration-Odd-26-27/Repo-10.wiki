@@ -3,12 +3,12 @@ Question 1: What kind of information sources are to be searched?
 We searched information from different sources such as research papers, websites, YouTube videos, 3D printing blogs, product manuals, and existing clay 3D printer designs. We mainly focused on information about the clay extrusion mechanism, piston and lead screw mechanisms, nozzle design, stepper motors, Arduino control, print-head movement, print-platform movement, frame construction, and suitable air-dry clay materials. We also studied existing clay 3D printers to understand their working, construction, advantages, and limitations.
 
 
-2.
+2.What are the existing solutions to the problem?
 
 Some existing solutions for 3D printing with clay include commercial ceramic 3D printers, syringe-based clay extrusion systems, piston-driven extrusion systems, and screw-based extrusion mechanisms. These printers use a controlled mechanism to push soft clay through a nozzle and deposit it layer by layer. Some designs use a moving print head, while others move the printing platform. Commercial printers provide good accuracy and reliability but can be expensive. DIY clay printers made using Arduino, stepper motors, lead screws, and simple mechanical parts are more affordable and suitable for small-scale projects. These existing solutions can be studied and modified to develop a simple and low-cost air-dry clay 3D printer.
 
 
-3.
+3.Have you gone through any DIY projects?
 
 Yes, we went through several DIY projects related to clay and ceramic 3D printers. We studied projects that used different methods for pushing clay through the nozzle, such as syringe, piston, air-pressure, and screw/auger mechanisms. We also looked at DIY printers made using Arduino, stepper motors, lead screws, aluminium frames, and modified FDM printers. These projects helped us understand how clay is supplied, how the print head moves, and how the clay is deposited layer by layer. We compared different designs to identify ideas that could be simplified and used for our own air-dry clay 3D printer. Some of the projects we referred to include RepRap ceramic extrusion, Jonathan Keep's ceramic printer, DIY ceramic printers, and open-source clay extrusion systems.
 
@@ -61,7 +61,8 @@ Taekyeom Lee – Making a Ceramics 3D Printer Ceramics 3D Printer Project⁠�
 
 Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
 
-4.
+
+4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out.
 
 
 | Sl. No. | Component | Sub-components / Details | Function / Purpose |
@@ -111,7 +112,7 @@ Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
 | 14 | Clay Material | Air-dry clay, water for consistency adjustment | Acts as the material used for 3D printing |
 
 
-5.
+5.Make sure that the information you collect are recent enough. 
 
 
 | Sl. No. | Components or Parts Used | Mechanism / Working Principle | Identified Links |
@@ -161,21 +162,10 @@ Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
 | 15 | Modified FDM printer, steel clay cartridge, piston, screw feeder, compressor | Clay is loaded into a cartridge, compressed by a piston and delivered to the printer extruder. | https://doi.org/10.1016/j.oceram.2025.100797 |
 
 
-6.What direct solutions are available for the need statement?
 
 
-Delta WASP 2040 Clay – A professional clay 3D printer that uses a special extruder to deposit clay layer by layer. It supports clay, porcelain and other ceramic materials. �
+6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
-
-StoneFlower 4.0 – Uses a ram extruder to push clay through a nozzle and can print clay, porcelain and paste-based materials. �
-
-
-Clay-printing kit/add-on – A conventional 3D printer can be modified with a clay-printing system consisting of a material container, pressure/extrusion mechanism and ceramic nozzle. 
-
-
-Pneumatic clay extrusion system – Compressed air can be used to push clay from a storage tank through a nozzle, allowing controlled material deposition.
-
-6.
 
  No. | Observation | Brief Description |
 
@@ -239,7 +229,7 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 "https://github.com/user-attachments/assets/a7ca3cda-139d-4462-9535-8072bce5e83c" />
 
 
-7.
+7.   Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images. 
 
 
 ## Observations from Local Market, Online Market and College Labs
@@ -255,7 +245,7 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 | 7 | Online Market | Existing clay 3D printers | Commercial clay printers deposit clay layer by layer using an extrusion system. | These printers helped us understand the overall construction and working of our proposed printer. |
 
 
-8.
+8.Calculate cost estimationfor the existing solution.
 
 ## Cost Estimation for Existing Solution
 
