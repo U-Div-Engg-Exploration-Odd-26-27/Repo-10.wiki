@@ -10,90 +10,59 @@ is less than time taken to built by human being.
 
 Mainly in today's world is bringing itself up with AI it has also to match this competition so that it can be also used in complex projects and could be ready in short time span so that it is used in many different specialised areas.
 ***
-3. How many projects have been built till the date to solve the problem?
+3. How many documented projects, prototypes, and commercial systems have been developed to address clay/ceramic 3D printing to date, and what are their respective approaches, key technologies, and limitations?
 
 The projects built related to this concept of solving 3d models manually through machine:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Number of Existing Projects and Solutions
+
+### Research Question
+
+**How many documented projects, prototypes, printer designs, and commercial systems have been developed to address clay/ceramic 3D printing to date, and what approaches, technologies, and limitations characterize each solution?**
+
+### Findings
+
+Our review identified **at least 15 documented projects, prototypes, printer designs, implementations, and commercial systems** developed for clay/ceramic 3D printing. The identified solutions use different approaches, including piston/syringe extrusion, pneumatic extrusion, auger extrusion, Cartesian motion, delta motion, and conversion of conventional FDM printers.
+
+> **Note:** There is no centralized database containing every DIY, student, research, and commercial clay 3D printer ever developed. Therefore, the number is reported as **at least 15 documented solutions**, rather than an exact worldwide count.
+
+### Existing Projects and Solutions
+
+| Sl. No. | Project / System | Main Approach / Technology | Relevance to Our Project | Identified Link |
+|:---:|---|---|---|---|
+| 1 | StoneFlower Ceramic 3D Printing Kit | Syringe/ram-based clay extrusion | Directly relevant to piston extrusion | [Link](https://www.stoneflower3d.com/about/) |
+| 2 | StoneFlower Clay Extruder V1.0 | DIY mechanical clay extruder | Relevant to low-cost extrusion | [Link](https://www.stoneflower3d.com/2017/11/20/clay-extruder-prototype-v-1-0/) |
+| 3 | StoneFlower Syringe Pump | Motor-driven volumetric syringe extrusion | Highly relevant to piston-based extrusion | [Link](https://www.stoneflower3d.com/blog/engineering/) |
+| 4 | Kera3D Open Hardware Printer | DIY printer with syringe-pump extrusion | Relevant to complete DIY machine design | [Link](https://hackaday.io/project/153285-open-hardware-3d-printer) |
+| 5 | CERAMBOT Pro Extruder | Mechanical clay extrusion | Relevant to automated clay extrusion | [Link](https://www.cerambot.com/how-to-convert-a-fdm-3d-printer-to-a-clay-3d-printer/) |
+| 6 | CERAMBOT Air Extruder | Pneumatic clay extrusion | Provides an alternative extrusion method | [Link](https://www.cerambot.com/) |
+| 7 | Jonathan Keep Ceramic Printer | DIY ceramic/clay extrusion | Important DIY reference | [Link](https://ivoroshea.blogspot.com/2017/04/clay-3d-printing-with-jonathan-keep.html) |
+| 8 | Sarah Trahan Clay Printer | Delta architecture with ram extrusion | Relevant to clay printer architecture | [Link](https://sarahtrahan.com/Clay-Printer) |
+| 9 | Karlsbayer LF3DP | Large-format Cartesian motion and extrusion | Relevant to XYZ motion architecture | [Link](https://karlsbayer.com/projects/lf3dp/) |
+| 10 | Kera3D GitHub Implementation | Open-source clay printer construction | Useful for DIY implementation | [Link](https://github.com/saarbastler/Kera3D) |
+| 11 | Jerome Swannack Cerambot Printer | CERAMBOT-based clay printing | Example of practical implementation | [Link](https://github.com/jerome3o/clay_3d_printing) |
+| 12 | Taekyeom Lee Ceramic Printer | Self-built ceramic 3D printer | Useful DIY ceramic-printing reference | [Link](https://makezine.com/article/digital-fabrication/3d-printing-workshop/3d-printing-ceramics-self-built-3d-printer/) |
+| 13 | $700 Ceramic Delta Printer | Delta motion with ceramic extrusion | Relevant to low-cost printer design | [Link](https://makezine.com/article/digital-fabrication/3d-printing-workshop/build-a-700-ceramic-spitting-delta-3d-printer/) |
+| 14 | Ryan Zhang Clay 3D Printer | Syringe and threaded-rod extrusion | Highly relevant to piston-based design | [Link](https://ryanbzhang.com/2025/11/16/clay-3d-printer/) |
+| 15 | WASP Clay 3D Printing | Professional ceramic extrusion | Commercial reference solution | [Link](https://www.3dwasp.com/en/ceramic-3d-printing-wasp-clay/) |
+| 16 | 3D PotterBot | Professional ceramic extrusion | Commercial ceramic-printing solution | [Link](https://www.3dpotter.com/) |
+| 17 | Eazao Ceramic Printer | Desktop clay/ceramic extrusion | Commercial desktop reference | [Link](https://www.eazao.com/) |
+
+### Summary of Existing Approaches
+
+| Approach | Examples | Main Advantage | Main Limitation |
+|---|---|---|---|
+| Piston / Syringe Extrusion | StoneFlower, Kera3D, Ryan Zhang | Simple and controllable material extrusion | Limited reservoir capacity |
+| Pneumatic Extrusion | CERAMBOT Air | Continuous and adjustable extrusion | Requires compressed air |
+| Auger / Screw Extrusion | Karlsbayer and other systems | Suitable for continuous extrusion | More complex mechanical system |
+| Cartesian Motion | Kera3D, Karlsbayer | Simple XYZ control and fabrication | Requires rigid frame and accurate alignment |
+| Delta Motion | Sarah Trahan, $700 Ceramic Delta | High-speed lightweight movement | More difficult calibration |
+| Commercial Ceramic Systems | WASP, 3D PotterBot, Eazao | Reliable and integrated system | Higher cost |
+
+### Conclusion
+
+The review identified **at least 15 documented solutions** for clay/ceramic 3D printing. Existing systems demonstrate that clay can be deposited using several extrusion and motion mechanisms. Among these, the **motor-driven piston/syringe extrusion combined with Cartesian XYZ motion** is particularly relevant to our project because it offers a relatively simple mechanical structure, controllable extrusion, and suitability for a student-built prototype.
+
+The actual number of clay/ceramic 3D-printing projects is likely higher because many DIY, student, laboratory, and unpublished projects are not centrally documented online.
 
 4.Compnents needed to match the functions,subsystems,operating-parameters of the 3D clay printer?
 
