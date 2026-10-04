@@ -90,9 +90,29 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 
 
 
+# _**7. Observations from Local Market, Online Market and College Laboratories**_
 
 
-## Cost Estimation for an Existing Solution
+
+| Sl. No. | Observation | Brief Description | How it Helps Our Project |
+|---|---|---|---|
+| 1 | Availability of stepper motors | NEMA 17 stepper motors are easily available from electronics and 3D-printer suppliers. | They can be used for X, Y, Z and clay extrusion movement. |
+| 2 | Availability of lead screws | T8 lead screws and nuts are commonly available as 3D-printer components. | They can convert rotary motion into accurate linear motion. |
+| 3 | Availability of Arduino boards | Arduino-compatible controller boards are easily available in the market. | They can control the motors, limit switches and printing process. |
+| 4 | Availability of aluminium profiles | Aluminium profiles, brackets and connectors are commonly used for machine frames. | They can be used to make a strong and rigid printer frame. |
+| 5 | Existing FDM printers in laboratories | FDM printers demonstrate the working of motors, belts, lead screws, print beds and controllers. | They help us understand the basic architecture and movement system of a 3D printer. |
+| 6 | Availability of clay | Air-dry clay and ceramic clay are available from art, craft and ceramic-material suppliers. | It provides an easily available and relatively low-cost printing material. |
+| 7 | Different nozzle sizes are available | Different nozzle diameters can be used according to the required clay flow and printing detail. | They allow us to test different layer widths and printing quality. |
+| 8 | Syringe mechanism is simple | A syringe and plunger provide a simple method for pushing clay through a nozzle. | It is suitable for developing a low-cost prototype. |
+| 9 | Clay consistency affects printing | Very dry clay may not flow properly, while very wet clay may not retain its shape. | It helps us select and maintain suitable clay consistency during printing. |
+| 10 | Printed clay requires controlled drying | Printed clay needs controlled drying to reduce deformation and cracking. | It helps us plan the post-printing drying process for better results. |
+
+
+
+
+# _**8.Cost Estimation for an Existing Solution**_
+
+
 
 For comparison, we considered a small student-built Cartesian/piston clay 3D printer instead of an expensive industrial printer. The estimated cost of the main components is given below.
 
