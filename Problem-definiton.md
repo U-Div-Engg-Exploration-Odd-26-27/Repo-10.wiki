@@ -113,7 +113,8 @@ Project opportunity: A compact, low-cost printer specifically designed for air-d
 
 
 2. REQUIREMENTS:
-Mechanical requirements:
+
+_**Mechanical requirements:**_
 Aluminium/MDF/acrylic frame,
 X-axis mechanism,
 Y-axis mechanism,
@@ -129,7 +130,8 @@ Piston,
 Nozzle,
 Flexible clay tube.
 
-D. Electrical requirements:
+_**Electrical requirements:**_
+
 Arduino/ESP32/STM32 controller,
 Stepper motor drivers,
 12 V/24 V power supply,
