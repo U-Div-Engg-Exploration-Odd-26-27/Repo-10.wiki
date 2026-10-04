@@ -111,3 +111,55 @@ Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
 | 14 | Clay Material | Air-dry clay, water for consistency adjustment | Acts as the material used for 3D printing |
 
 
+5.
+
+
+| Sl. No. | Components or Parts Used | Mechanism / Working Principle | Identified Links |
+
+
+
+| 1 | Syringe, piston, lead screw, stepper motor | The stepper motor rotates the lead screw, which moves the piston forward and pushes clay through the nozzle. | https://reprap.org/wiki/Ceramic_Extrusion |
+
+
+| 2 | Clay syringe, pressure system, solenoid valve, nozzle | Compressed air creates pressure inside the syringe and pushes the clay through the nozzle. | https://reprap.org/wiki/Ceramic_Extrusion |
+
+
+| 3 | Auger screw, clay container, stepper motor, nozzle | The rotating auger screw continuously moves clay towards the nozzle for extrusion. | https://reprap.org/wiki/Ceramic_Extrusion |
+
+
+| 4 | NEMA 17 motor, screw extruder, nozzle | The motor rotates the screw, forcing clay forward; the nozzle diameter controls the deposited clay line. | https://www.researchgate.net/publication/358355584_A_trial_to_convert_a_polymer_FDM_3D_printer_to_handle_clay_materials |
+| 5 | Syringe, piston, linear guides, stepper motors | Controlled piston movement produces a controlled flow of clay through the nozzle. | https://www.mdpi.com/2075-5309/16/16/3227 |
+
+
+| 6 | Belt-driven syringe plunger, lead screw, motor | A motor-driven mechanism moves the syringe plunger to push clay out of the nozzle. | https://fabacademy.org/2026/labs/vujade/students/aisha-alshehri/w12.html |
+
+
+| 7 | Piston, lead screw, NEMA motor, clay reservoir | Rotary motion of the motor is converted into linear piston movement to compress and extrude clay. | https://researchgate.net/publication/399201247_Robosense_30_CERA_III_Adaptive_Robotic_Clay_Printing |
+
+
+| 8 | Clay reservoir, auger extruder, nozzle, stepper motor | The auger rotates and feeds clay towards the nozzle, allowing extrusion to start and stop accurately. | https://karlsbayer.com/projects/lf3dp/ |
+
+
+| 9 | Air-pressure extruder, syringe, nozzle | Air pressure pushes clay from the reservoir through the nozzle and deposits it layer by layer. | https://www.3dprinting.com/ceramic/making-a-ceramics-3d-printer-with-taekyeom-lee/ |
+
+
+| 10 | Auger screw, housing, motor, nozzle | An auger screw rotates inside a housing and controls the continuous flow of clay. | https://www.3dprinting.com/ceramic/making-a-ceramics-3d-printer-with-taekyeom-lee/ |
+
+
+| 11 | NEMA 17 motor, lead screw, piston, nozzle | The lead screw provides controlled linear movement of the piston for clay extrusion. | https://ionic3dp.com/products/delta-cera-30/ |
+
+
+| 12 | Syringe pump, disposable syringe, nozzle | A mechanical syringe pump pushes clay through a replaceable nozzle without using compressed air. | https://www.kickstarter.com/projects/1771960444/stoneflower-ceramic-3d-printing-kit |
+
+
+| 13 | Aluminium frame, linear guides, stepper motors, build platform, clay reservoir | Cartesian motion system moves the print head/platform while a controlled extrusion system deposits clay. | https://www.mdpi.com/2075-5309/16/16/3227 |
+
+
+| 14 | Clay extruder, rotating print table, 3-axis movement | The printer uses three-axis movement with a rotating table to position the clay during printing. | https://fabacademy.org/2024/labs/dilijan/projects/machine_building/ |
+
+
+| 15 | Modified FDM printer, steel clay cartridge, piston, screw feeder, compressor | Clay is loaded into a cartridge, compressed by a piston and delivered to the printer extruder. | https://doi.org/10.1016/j.oceram.2025.100797 |
+
+
+
+
