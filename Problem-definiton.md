@@ -199,6 +199,25 @@ _**Client's Objective:**_
 #  _**IDENTIFY CONSTRAINTS**_
 
 
+1.The total cost of the printer should not exceed ₹8,000.
+
+2.The maximum build volume should be limited to 200 × 200 × 200 mm.
+
+3.The layer height should be maintained between 1–3 mm.
+
+4.The nozzle diameter should be between 2–5 mm.
+
+5.The printing speed should not exceed 30 mm/s.
+
+6.The power consumption should be limited to 300 W.
+
+7.The printer should operate using a 12–24 V DC power supply.
+
+8.The positioning accuracy should be within ±1 mm.
+
+9.The clay reservoir should have a capacity of approximately 2kg.
+
+10.The overall machine size should not exceed approximately 500 × 500 × 600 mm.
 
 
 
