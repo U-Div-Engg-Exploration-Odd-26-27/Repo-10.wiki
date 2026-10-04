@@ -31,15 +31,11 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 
 | Sl. No. | Existing Solution | Working Principle | Main Advantage |
 |---|---|---|---|
-| 1 | Syringe/Piston Extrusion | A piston pushes clay through a syringe and nozzle. | Simple and low cost |
-| 2 | Screw/Auger Extrusion | A rotating screw pushes clay continuously towards the nozzle. | Continuous and controlled extrusion |
-| 3 | Pneumatic Extrusion | Compressed air pushes clay from a container through a nozzle. | Smooth and continuous material flow |
-| 4 | Ram Extrusion | A mechanically driven ram pushes a large quantity of clay towards the print head. | Suitable for larger prints |
-| 5 | CERAMBOT System | An electric actuator or air pressure pushes clay through the extruder. | Can convert an FDM printer into a clay printer |
-| 6 | Delta Clay Printer | Three arms control the position of the print head while clay is extruded. | Fast movement and compact structure |
-| 7 | Cartesian Clay Printer | X, Y and Z axes independently move the print head or platform. | Simple to understand and construct |
-| 8 | SCARA Clay Printer | Rotating robotic arms position the extrusion head. | Suitable for larger ceramic objects |
-
+| 1 | Piston/Syringe Based Clay 3D Printer | A stepper motor moves a lead screw, which pushes a piston and forces clay through a nozzle. | Simple, low-cost and easy to construct |
+| 2 | Auger Extruder Clay 3D Printer | A rotating auger screw pushes clay from the hopper towards the nozzle for continuous extrusion. | Provides continuous and controlled clay flow |
+| 3 | Multi-Head Clay 3D Printer | Multiple clay hoppers and extrusion heads deposit different types or colours of clay. | Can print with multiple clay materials or colours |
+| 4 | Robotic Arm Clay 3D Printer | A multi-axis robotic arm moves the clay extrusion nozzle in different directions to create the object layer by layer. | Flexible movement and suitable for complex shapes |
+| 5 | Hybrid Clay 3D Printer (Clay + Water) | Clay and water are mixed in a chamber and the mixture is extruded through a nozzle. | Allows adjustment of clay consistency during printing |
 
 
 
