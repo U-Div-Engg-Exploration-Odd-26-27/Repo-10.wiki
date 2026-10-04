@@ -175,26 +175,13 @@ Clay-printing kit/add-on – A conventional 3D printer can be modified with a cl
 
 Pneumatic clay extrusion system – Compressed air can be used to push clay from a storage tank through a nozzle, allowing controlled material deposition.
 
-
-7. Observations from local market, online market and labs.
-
-
-No.             Observation.                    Brief description.
+6.
 
 
-1               Clay extrusion system.         Clay is stored in a container and pushed toward the nozzle using pressure.
-
-
-2               Syringe/ram mechanism.          A piston pushes clay forward and gives controlled material flow.
-
-
-3               Pneumatic system.               Compressed air can push clay through a pipe and nozzle.
-
-
-4               Stepper-motor movement.         Stepper motors provide controlled movement of the X, Y and Z axes.
-
-
-5               Different nozzle sizes.         Ceramic clay printers use different nozzle diameters to control layer thickness and material flow.
-
-
-                                               StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm.
+| No. | Image | Observation | Brief Description |
+|---:|:---:|---|---|
+| 1 | <img src="https://jetclay.com/wp-content/uploads/2021/12/2-1.jpg" width="200" alt="Clay Extrusion System" /> | Clay extrusion system | Clay is stored in a container and pushed toward the nozzle using pressure. |
+| 2 | <img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1820x1280:format=jpg/path/s392b8a0694461bed/image/i4baa15c741a1a32e/version/1695923801/image.jpg" width="200" alt="Ram Extruder" /> | Syringe/Ram mechanism | A piston pushes clay forward and provides controlled material flow. |
+| 3 | <img src="http://www.eazao.com/wp-content/uploads/2021/11/Eazao-Air-Kit-all-parts-2.png" width="200" alt="Pneumatic System" /> | Pneumatic system | Compressed air can push clay through a pipe and nozzle. |
+| 4 | <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRzY0henuSFRMnwRyieAjb17dV7xm9qTgxulCJY9XnLKMfaJe4cPfCFQpJ1_y6xH03SB4xk_9-C6kPhJ30" width="200" alt="Linear Motion Axis" /> | Stepper-motor movement | Stepper motors provide controlled movement of the X, Y, and Z axes. |
+| 5 | <img src="https://3dpotter.com/wp-content/uploads/2024/04/nozzlesizes.png" width="200" alt="Nozzle Sizes" /> | Different nozzle sizes | Ceramic clay printers use different nozzle diameters to control layer thickness and material flow. StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm. |
