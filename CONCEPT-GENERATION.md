@@ -24,15 +24,9 @@
 
 
 
-# Functional Tree – Ceramic / Air-Dry Clay 3D Printer
 
-## Main Function
 
-| Main Function |
-|---|
-| **3D Print an Object Using Air-Dry Clay** |
-
-## Functional Tree
+# _**FUNCTIONAL TREE**_
 
 | No. | Main Function | Sub-Function | Detailed Function |
 |---:|---|---|---|
