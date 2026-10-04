@@ -11,19 +11,52 @@ Some existing solutions for 3D printing with clay include commercial ceramic 3D 
 3.
 
 Yes, we went through several DIY projects related to clay and ceramic 3D printers. We studied projects that used different methods for pushing clay through the nozzle, such as syringe, piston, air-pressure, and screw/auger mechanisms. We also looked at DIY printers made using Arduino, stepper motors, lead screws, aluminium frames, and modified FDM printers. These projects helped us understand how clay is supplied, how the print head moves, and how the clay is deposited layer by layer. We compared different designs to identify ideas that could be simplified and used for our own air-dry clay 3D printer. Some of the projects we referred to include RepRap ceramic extrusion, Jonathan Keep's ceramic printer, DIY ceramic printers, and open-source clay extrusion systems.
+
+
 15 webpages/projects you can list as references:
+
+
 RepRap – Ceramic Extrusion RepRap Ceramic Extrusion⁠�
+
+
 Jonathan Keep – Build Your Own Ceramic Delta 3D Printer Ceramic Delta 3D Printer⁠�
+
+
 Luke Arnone – Ceramic 3D Printer Ceramic 3D Printer Project⁠�
+
+
 Fab Academy – Ceramic 3D Printer JANQ TANJANQ Ceramic 3D Printer⁠�
+
+
 FabLabbers – Making a Clay Printer Making a Clay Printer⁠�
+
+
 JetClay – Open Source Clay Extrusion System JetClay Extrusion System⁠�
+
+
 Bryan Cera – Mechanical Paste Extruder Bryan Cera Open Projects⁠�
+
+
 Willys Garage Norway – DIY Ceramics 3D Printer DIY Ceramics 3D Printer Extruder Experiments⁠�
+
+
 Hackaday – Clay Printer Keeps It Simple Clay 3D Printer Keeps It Simple⁠�
+
+
+
 SparkFun – Ceramic 3D Printer Experiment Great Ceramic 3D Printer Experiment⁠�
+
+
 Cults3D – Getting Started With Ceramic 3D Printing 3D Printing in Ceramics⁠�
+
+
 Carina Kristensen – 3D Clay Printer Final Project 3D Clay Printer Final Project⁠�
+
+
 Tom Mahota – Ceramic 3D Printer Project Ceramic 3D Printer Project⁠�
+
+
 Taekyeom Lee – Making a Ceramics 3D Printer Ceramics 3D Printer Project⁠�
+
+
 Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
