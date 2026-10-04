@@ -161,5 +161,33 @@ Karls Bayer – Large Format Ceramic 3D Printer LF3DP Ceramic 3D Printer⁠�
 | 15 | Modified FDM printer, steel clay cartridge, piston, screw feeder, compressor | Clay is loaded into a cartridge, compressed by a piston and delivered to the printer extruder. | https://doi.org/10.1016/j.oceram.2025.100797 |
 
 
+6.What direct solutions are available for the need statement?
 
 
+Delta WASP 2040 Clay – A professional clay 3D printer that uses a special extruder to deposit clay layer by layer. It supports clay, porcelain and other ceramic materials. �
+
+
+StoneFlower 4.0 – Uses a ram extruder to push clay through a nozzle and can print clay, porcelain and paste-based materials. �
+
+
+Clay-printing kit/add-on – A conventional 3D printer can be modified with a clay-printing system consisting of a material container, pressure/extrusion mechanism and ceramic nozzle. 
+
+
+Pneumatic clay extrusion system – Compressed air can be used to push clay from a storage tank through a nozzle, allowing controlled material deposition.
+
+
+7. Observations from local market, online market and labs.
+
+
+No.             Observation                    Brief description
+1               Clay extrusion system          Clay is stored in a container and pushed toward the nozzle using pressure.
+
+2               Syringe/ram mechanism          A piston pushes clay forward and gives controlled material flow.
+
+3               Pneumatic system               Compressed air can push clay through a pipe and nozzle.
+
+4               Stepper-motor movement         Stepper motors provide controlled movement of the X, Y and Z axes.
+
+5               Different nozzle sizes         Ceramic clay printers use different nozzle diameters to control layer thickness and material flow.
+
+                                               StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm.
