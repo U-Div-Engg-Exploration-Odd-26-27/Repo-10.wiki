@@ -95,12 +95,19 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 The information collected for the Hybrid Clay 3D Printer (Clay + Water) was checked against recent research and current clay 3D-printing developments. The following technologies shown in the provided reference image are still relevant:
 
 Piston/Syringe-based clay extrusion – A plunger/piston pushes clay toward the nozzle. Recent research continues to use plunger-based feeding for ceramic clay extrusion. 
+<img width="974" height="1280" alt="1 img" src="https://github.com/user-attachments/assets/399142da-7b2e-4856-a296-e146ed60d89c" />
+
 
 Auger extruder – A rotating screw/auger pushes clay through the nozzle. Recent clay-printer designs continue to use auger-based extrusion. 
+<img width="1280" height="1140" alt="2 img" src="https://github.com/user-attachments/assets/22cb0ab5-44c7-4851-9452-8c83f89fff0a" />
+
 
 Multi-head extrusion – Multiple extrusion heads can be used for different materials or clay types. Multi-nozzle additive-manufacturing systems are an active current technology.
+<img width="1280" height="1089" alt="3 img" src="https://github.com/user-attachments/assets/d8f78728-8ea1-4e03-8de9-091d376c947d" />
+
 
 Robotic-arm clay printing – Six-axis robotic arms are currently being researched and used for ceramic/clay additive manufacturing. 
+<img width="1280" height="1111" alt="4 img" src="https://github.com/user-attachments/assets/463d5162-2bee-461d-a1b1-ff12e87865b4" />
 
 Clay + water mixing – Controlling the clay's water/moisture content is important for successful extrusion and layer formation. Recent research specifically investigates water addition and clay-printing parameters. 
 
