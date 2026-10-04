@@ -183,33 +183,51 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 
 
 
-|---:|---|---|
 
 
 
-| 1 | Clay extrusion system | Clay is stored in a container and pushed toward the nozzle using pressure. |
+| 1 | Clay extrusion system | Clay is stored in a container and pushed toward the nozzle using pressure.   
 
 
-
-
-
-| 2 | Syringe/Ram mechanism | A piston pushes clay forward and provides controlled material flow. |
+<img width="250" height="200" alt="1" src="https://github.com/user-attachments/assets/33d51884-fc1c-41ed-a5c4-6e6a2a7fe582" />
 
 
 
 
 
-| 3 | Pneumatic system | Compressed air can push clay through a pipe and nozzle. |
+| 2 | Syringe/Ram mechanism | A piston pushes clay forward and provides controlled material flow. |   
+
+
+<img width="250" height="200" alt="2" src="https://github.com/user-attachments/assets/6d1ceadf-e1a0-4b2c-ab68-9b6512f4bfc3" />
 
 
 
 
 
-| 4 | Stepper-motor movement | Stepper motors provide controlled movement of the X, Y, and Z axes. |
+
+| 3 | Pneumatic system | Compressed air can push clay through a pipe and nozzle. |  
+
+
+<img width="250" height="200" alt="3" src="https://github.com/user-attachments/assets/81a8cf10-cec3-47c1-9c14-f4368c357597" />
 
 
 
 
 
-| 5 | Different nozzle sizes | Ceramic clay printers use different nozzle diameters to control layer thickness and material flow. StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm. | 
+
+| 4 | Stepper-motor movement | Stepper motors provide controlled movement of the X, Y, and Z axes. |  
+
+
+<img width="250" height="200" alt="4" src="https://github.com/user-attachments/assets/73d4f8c7-de21-4599-8542-ab6f826d1ed9" />
+
+
+
+
+
+
+| 5 | Different nozzle sizes | Ceramic clay printers use different nozzle diameters to control layer thickness and material flow. StoneFlower, for example, supports nozzle sizes from about 0.25–7 mm. |   
+
+
+<img width="250" height="200" alt="5" src="https://github.com/user-attachments/assets/a7ca3cda-139d-4462-9535-8072bce5e83c" />
+
 
