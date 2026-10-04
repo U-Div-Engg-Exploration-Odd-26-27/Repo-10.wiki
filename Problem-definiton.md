@@ -84,6 +84,21 @@ Ans -A layer height of about 1–3 mm should be maintained.
 20 | How can the printer continue after a temporary interruption? |
 
 Ans- The controller can pause the movement and clay supply and then resume the printing process.
+
+
+3.2 BASIC SURVEY AND REQUIREMENTS:
+
+1. BASIC SURVEY: 
+Material: Air-dry clay + controlled amount of water.
+
+Clay consistency: Clay should be soft enough to flow but stiff enough to hold its shape.
+
+Feeding method: Piston/syringe, screw/auger, or compressed-air system.
+
+Extrusion: Continuous and uniform clay flow.
+
+Nozzle: Suitable diameter according to required detail.
+
   
 
 
