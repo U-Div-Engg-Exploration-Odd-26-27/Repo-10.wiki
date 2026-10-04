@@ -189,7 +189,11 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 | 1 | Clay extrusion system | Clay is stored in a container and pushed toward the nozzle using pressure.   
 
 
-"https://github.com/user-attachments/assets/33d51884-fc1c-41ed-a5c4-6e6a2a7fe582" />
+"https://github.com/user-attachments/assets/a77fafc3-d4e1-49e4-878a-634a56e18dfd" />
+
+
+
+
 
 
 
@@ -198,7 +202,9 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 | 2 | Syringe/Ram mechanism | A piston pushes clay forward and provides controlled material flow. |   
 
 
-"https://github.com/user-attachments/assets/6d1ceadf-e1a0-4b2c-ab68-9b6512f4bfc3" />
+
+"https://github.com/user-attachments/assets/06d3f56d-50fc-45a4-b093-f357126ca32b" />
+
 
 
 
@@ -208,7 +214,9 @@ Pneumatic clay extrusion system – Compressed air can be used to push clay from
 | 3 | Pneumatic system | Compressed air can push clay through a pipe and nozzle. |  
 
 
-"https://github.com/user-attachments/assets/81a8cf10-cec3-47c1-9c14-f4368c357597" />
+"https://github.com/user-attachments/assets/0a94c5c1-1057-41ad-8f2f-b3855acbfc7e" />
+
+
 
 
 
