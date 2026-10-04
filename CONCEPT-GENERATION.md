@@ -58,3 +58,6 @@
 |  |  | Support shape | Prevent deformation during drying |
 |  |  | Control drying | Maintain a controlled drying rate |
 |  |  | Prevent cracking | Control moisture and humidity |
+
+
+<img width="1312" height="1056" alt="FUNCTIONAL TREE" src="https://github.com/user-attachments/assets/bc44e6ba-34a2-4982-a243-c8213a125f32" />
