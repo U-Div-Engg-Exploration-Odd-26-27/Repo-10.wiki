@@ -88,6 +88,38 @@ For our ceramic air-dry clay 3D printer project, we searched different sources t
 | 20 | — | Air-Dry Ceramic Clay | Acts as the printing material used to create the final object. |
 
 
+# _**Q5. Make sure that the information you collect is recent enough?**_
+
+
+
+The information collected for the Hybrid Clay 3D Printer (Clay + Water) was checked against recent research and current clay 3D-printing developments. The following technologies shown in the provided reference image are still relevant:
+
+Piston/Syringe-based clay extrusion – A plunger/piston pushes clay toward the nozzle. Recent research continues to use plunger-based feeding for ceramic clay extrusion. 
+
+Auger extruder – A rotating screw/auger pushes clay through the nozzle. Recent clay-printer designs continue to use auger-based extrusion. 
+
+Multi-head extrusion – Multiple extrusion heads can be used for different materials or clay types. Multi-nozzle additive-manufacturing systems are an active current technology.
+
+Robotic-arm clay printing – Six-axis robotic arms are currently being researched and used for ceramic/clay additive manufacturing. 
+
+Clay + water mixing – Controlling the clay's water/moisture content is important for successful extrusion and layer formation. Recent research specifically investigates water addition and clay-printing parameters. 
+
+
+# _**Q6. What direct solutions are available for the need statement?**_
+
+Need statement:
+“To develop a clay 3D printer that can control clay and water mixing and extrude the prepared clay mixture accurately layer by layer.”
+
+| Sl. No. | Existing Solution | Brief Description | Main Principle |
+|---:|---|---|---|
+| 1 | **Piston/Syringe-Based Clay 3D Printer** | Uses a clay reservoir/syringe and piston. A motor moves the piston to push clay through a nozzle. | Positive-displacement extrusion |
+| 2 | **Auger Extruder Clay 3D Printer** | Clay is stored in a hopper and a rotating auger/screw pushes it toward the nozzle. | Screw/auger extrusion |
+| 3 | **Multi-Head Clay 3D Printer** | Uses two or more clay reservoirs and extrusion heads, allowing different clay types or materials to be deposited. | Multi-head extrusion |
+| 4 | **Robotic-Arm Clay 3D Printer** | A robotic arm carries the clay extruder and moves it through X, Y and Z directions, with additional rotational freedom. | Six-axis robotic extrusion |
+| 5 | **Hybrid Clay 3D Printer – Clay + Water** | Clay and water are supplied to a mixing chamber, where the mixture is prepared before being extruded through the nozzle. | Controlled mixing + extrusion |
+
+
+
 
 
 # _**7. Observations from Local Market, Online Market and College Laboratories**_
