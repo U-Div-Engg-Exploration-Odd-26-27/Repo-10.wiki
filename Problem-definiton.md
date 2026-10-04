@@ -6,7 +6,7 @@ CURRENT AIR DRY CLAY 3D PRINTING METHODS SUFFER FROM SHRINKAGE CRACKING,HIGH COS
 Question and answer
 
 1 | How can the printer make complex clay shapes accurately? |
- By coordinating X, Y and Z movements with controlled clay extrusion.
+Ans- By coordinating X, Y and Z movements with controlled clay extrusion.
 
 2 | How can the printer stop earlier layers from getting deformed? | 
 By controlling layer height, extrusion rate, speed and clay viscosity.
