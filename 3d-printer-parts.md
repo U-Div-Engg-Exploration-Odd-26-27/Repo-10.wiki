@@ -37,17 +37,36 @@
 
 ## 3.Dhanush
 
-### X Axis part 1
+###1.X Axis part 1
 <img width="416" height="251" alt="Screenshot 2026-11-12 120135" src="https://github.com/user-attachments/assets/d5645824-0c4a-4a0b-aac9-2560d86ed65d" />
 
 
-### X Axis part 2
+### 2.X Axis part 2
 <img width="347" height="252" alt="Screenshot 2026-11-12 084952" src="https://github.com/user-attachments/assets/68eb513e-e694-4195-bb3e-da75947a7cd6" />
 
-### X Axis Rod
+
+### 3.XAxis Rod
 <img width="347" height="230" alt="Screenshot 2026-11-12 084927" src="https://github.com/user-attachments/assets/27ff401c-f38d-4619-a79f-f427eab641f7" />
 
-### Y Axis Rod
+
+### 4.Y Axis Rod
 <img width="258" height="328" alt="Screenshot 2026-11-12 084827" src="https://github.com/user-attachments/assets/6b7c2e1a-7c18-4c9b-bcc3-9c99609ae257" />
+
+
+## 4.Tanvi
+
+###1.Frame
+<img width="335" height="331" alt="Screenshot 2026-11-12 084625" src="https://github.com/user-attachments/assets/bcbff635-a7dc-4974-b7d7-07319f63aec8" />
+
+###  2.Z Axis Rod
+<img width="398" height="261" alt="Screenshot 2026-11-12 085122" src="https://github.com/user-attachments/assets/79d5b065-9585-42e9-b422-c25e4e442c84" />
+
+
+### 3.Brackets 1
+<img width="214" height="212" alt="Screenshot 2026-11-12 085149" src="https://github.com/user-attachments/assets/03ad553d-caee-420e-bbaf-c4524f276498" />
+
+### 4.Bracket 2
+<img width="251" height="212" alt="Screenshot 2026-11-12 085209" src="https://github.com/user-attachments/assets/fa546ad0-5efe-4204-aa3c-1fd165c0cc68" />
+
 
 
