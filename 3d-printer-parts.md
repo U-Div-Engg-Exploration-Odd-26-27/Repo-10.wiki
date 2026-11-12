@@ -37,11 +37,11 @@
 
 ## 3.Dhanush
 
-### 1.X Axis part 1
+### 1.X Axis bracket part 1
 <img width="416" height="251" alt="Screenshot 2026-11-12 120135" src="https://github.com/user-attachments/assets/d5645824-0c4a-4a0b-aac9-2560d86ed65d" />
 
 
-### 2.X Axis part 2
+### 2.X Axis bracket part 2
 <img width="347" height="252" alt="Screenshot 2026-11-12 084952" src="https://github.com/user-attachments/assets/68eb513e-e694-4195-bb3e-da75947a7cd6" />
 
 
