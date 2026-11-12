@@ -1,5 +1,6 @@
-## Electronics Selection for Piston-Based Clay 3D Printer
+#  Electronics Selection for Piston-Based Clay 3D Printer
 
+## 1.Intrduction
 Unlike conventional filament-based 3D printers, this printer uses a piston and syringe mechanism to push clay through a nozzle. The printer requires electronic components to control the movement of the printing mechanism, printing bed and clay extrusion system. We have selected the ESP32 DevKit V1 as the main controller, NEMA 17 stepper motors for movement and A4988 motor drivers to control the motors.
 
 ## 2. Electronic Components Required
@@ -22,7 +23,7 @@ A stepper motor is an electrical motor that rotates in small, fixed steps. It al
 
 We selected NEMA 17 because it is commonly used in 3D printers and CNC machines.
 
-### 3.1 Stepper Motor Specifications – NEMA 17
+### 3.Stepper Motor Specifications – NEMA 17
 
 | Parameter | Specification |
 |---|---|
@@ -37,3 +38,4 @@ We selected NEMA 17 because it is commonly used in 3D printers and CNC machines.
 | Holding Torque | Approximately 40 N·cm |
 | Number of Wires | 4 |
 | Operating System | Two-phase |
+
