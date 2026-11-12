@@ -31,13 +31,13 @@
 ### 3.Piston holder
 <img width="326" height="266" alt="Screenshot 2026-11-12 094342" src="https://github.com/user-attachments/assets/13f1b3bb-3364-4cf2-9617-e7f40410162b" />
  
-4.Stepper Motor Brackets
+### 4.Stepper Motor Brackets
 <img width="278" height="262" alt="Screenshot 2026-11-12 084901" src="https://github.com/user-attachments/assets/8890a83c-2768-4b48-bb33-dd0a2f0ffa41" />
 
 
 ## 3.Dhanush
 
-###1.X Axis part 1
+### 1.X Axis part 1
 <img width="416" height="251" alt="Screenshot 2026-11-12 120135" src="https://github.com/user-attachments/assets/d5645824-0c4a-4a0b-aac9-2560d86ed65d" />
 
 
