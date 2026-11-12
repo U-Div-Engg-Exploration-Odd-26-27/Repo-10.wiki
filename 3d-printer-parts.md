@@ -17,5 +17,15 @@
 <img width="507" height="329" alt="Screenshot 2026-11-12 084705" src="https://github.com/user-attachments/assets/4868da6a-cada-4259-a5c7-7f955c8f3c35" />
 
 
-2.Adithi V Siddamal
-1.
+## 2.Adithi V Siddamal
+
+### 1.Piston Controler
+<img width="428" height="350" alt="Screenshot 2026-11-12 094427" src="https://github.com/user-attachments/assets/a34b9cf9-e0c6-40cd-b665-bdf1f2fe594c" />
+
+### 2.Piston
+<img width="377" height="274" alt="Screenshot 2026-11-12 114751" src="https://github.com/user-attachments/assets/c5865fad-8628-413f-8745-d03fd3f4ef53" />
+
+
+### 3.Piston holder
+<img width="326" height="266" alt="Screenshot 2026-11-12 094342" src="https://github.com/user-attachments/assets/13f1b3bb-3364-4cf2-9617-e7f40410162b" />
+
