@@ -15,6 +15,8 @@
 
 ###  4.Bed Holder
 <img width="507" height="329" alt="Screenshot 2026-11-12 084705" src="https://github.com/user-attachments/assets/4868da6a-cada-4259-a5c7-7f955c8f3c35" />
+<img width="529" height="265" alt="Screenshot 2026-11-12 084733" src="https://github.com/user-attachments/assets/9286c4af-74eb-4497-b0e1-dcfb8af98e3d" />
+
 
 
 ## 2.Adithi V Siddamal
