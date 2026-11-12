@@ -30,4 +30,23 @@
 
 ### 3.Piston holder
 <img width="326" height="266" alt="Screenshot 2026-11-12 094342" src="https://github.com/user-attachments/assets/13f1b3bb-3364-4cf2-9617-e7f40410162b" />
+ 
+4.Stepper Motor Brackets
+<img width="278" height="262" alt="Screenshot 2026-11-12 084901" src="https://github.com/user-attachments/assets/8890a83c-2768-4b48-bb33-dd0a2f0ffa41" />
+
+
+## 3.Dhanush
+
+### X Axis part 1
+<img width="416" height="251" alt="Screenshot 2026-11-12 120135" src="https://github.com/user-attachments/assets/d5645824-0c4a-4a0b-aac9-2560d86ed65d" />
+
+
+### X Axis part 2
+<img width="347" height="252" alt="Screenshot 2026-11-12 084952" src="https://github.com/user-attachments/assets/68eb513e-e694-4195-bb3e-da75947a7cd6" />
+
+### X Axis Rod
+<img width="347" height="230" alt="Screenshot 2026-11-12 084927" src="https://github.com/user-attachments/assets/27ff401c-f38d-4619-a79f-f427eab641f7" />
+
+### Z Axis Rod
+<img width="398" height="261" alt="Screenshot 2026-11-12 085122" src="https://github.com/user-attachments/assets/37ba95de-bb0a-4c11-80de-ee4984883be8" />
 
