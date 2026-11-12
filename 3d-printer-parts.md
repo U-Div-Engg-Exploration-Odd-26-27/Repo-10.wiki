@@ -47,6 +47,7 @@
 ### X Axis Rod
 <img width="347" height="230" alt="Screenshot 2026-11-12 084927" src="https://github.com/user-attachments/assets/27ff401c-f38d-4619-a79f-f427eab641f7" />
 
-### Z Axis Rod
-<img width="398" height="261" alt="Screenshot 2026-11-12 085122" src="https://github.com/user-attachments/assets/37ba95de-bb0a-4c11-80de-ee4984883be8" />
+### Y Axis Rod
+<img width="258" height="328" alt="Screenshot 2026-11-12 084827" src="https://github.com/user-attachments/assets/6b7c2e1a-7c18-4c9b-bcc3-9c99609ae257" />
+
 
