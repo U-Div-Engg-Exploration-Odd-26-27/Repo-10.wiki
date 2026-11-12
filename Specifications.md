@@ -15,3 +15,25 @@ Unlike conventional filament-based 3D printers, this printer uses a piston and s
 | 7 | Capacitor | 100 µF, 35 V or higher | 3 | Reduces voltage fluctuations at motor-driver inputs |
 | 8 | Connecting Wires | Jumper wires and motor wires | As required | Provides electrical connections |
 | 9 | Voltage Regulator | 5 V regulated output | 1 | Supplies power to peripherals if required |
+
+### 3.Stepper Motor Selection – NEMA 17
+Selected Motor: NEMA 17 Bipolar Stepper Motor
+A stepper motor is an electrical motor that rotates in small, fixed steps. It allows accurate control of movement and position.
+
+We selected NEMA 17 because it is commonly used in 3D printers and CNC machines.
+
+### 3.1 Stepper Motor Specifications – NEMA 17
+
+| Parameter | Specification |
+|---|---|
+| Motor Type | Bipolar Stepper Motor |
+| Frame Size | 42 × 42 mm |
+| Model | 17HS4401 or equivalent |
+| Motor Length | Approximately 40 mm |
+| Rated Current | 1.5 A per phase |
+| Rated Voltage | Approximately 3–4 V |
+| Step Angle | 1.8° |
+| Steps per Revolution | 200 |
+| Holding Torque | Approximately 40 N·cm |
+| Number of Wires | 4 |
+| Operating System | Two-phase |
