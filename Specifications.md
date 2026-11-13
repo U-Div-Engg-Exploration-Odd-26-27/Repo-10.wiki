@@ -55,8 +55,11 @@ We require four stepper motors for our piston-based air-dry clay 3D printer.
 
 
 
-### ESP32 DevKit V1 – Technical Specifications
+### 5.Microcontroller Selection – ESP32
+Selected Controller: ESP32 DevKit V1
+ESP32 is a microcontroller development board used to control electronic devices and motors.
 
+It acts as the main control unit of our 3D printer.
 | Specification | Details |
 |---|---|
 | Board | ESP32 DevKit V1 |
