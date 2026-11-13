@@ -71,3 +71,21 @@ It acts as the main control unit of our 3D printer.
 | Bluetooth | Yes |
 | Programming Software | Arduino IDE |
 | USB Connection | Micro USB or USB-C, depending on board version |
+
+
+_**Functions of ESP32 in Our Printer**_
+1. Controls the three stepper motors.
+2. Sends STEP and DIR signals to motor drivers.
+3. Controls the X-axis and Y-axis movements.
+4. Controls piston movement for clay extrusion.
+5. Receives input from limit switches.
+6. Communicates with the LCD display.
+7. Executes the printing movement commands.
+
+
+_**Why ESP32?**_
+- Low-cost microcontroller.
+- Easy programming using Arduino IDE.
+- Supports multiple GPIO pins.
+- Provides Wi-Fi and Bluetooth connectivity.
+- Compatible with A4988 motor drivers.
