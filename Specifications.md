@@ -148,27 +148,6 @@ Why 24 V?
 4. Suitable for low-cost 3D printer electronics.
 Note: The ESP32 must not be powered directly from 24 V. Use a suitable regulated 5 V supply or its USB input. Connect the ESP32 and motor-driver logic grounds appropriately.
 
-Block Diagram
-
-
-              24V DC POWER SUPPLY
-                       |
-             +---------+---------+
-             |         |         |
-          A4988      A4988     A4988
-          Driver     Driver    Driver
-             |         |         |
-          NEMA 17   NEMA 17   NEMA 17
-             |         |         |
-           X-axis    Y-axis    Piston
-                       ^
-                       |
-                 ESP32 DEVKIT
-                       |
-                +------+------+
-                |             |
-             LCD Display   Limit Switches
-
 
 ### Motor Driver Connections
 Each A4988 driver has two main sides:
