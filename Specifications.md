@@ -89,3 +89,83 @@ _**Why ESP32?**_
 - Supports multiple GPIO pins.
 - Provides Wi-Fi and Bluetooth connectivity.
 - Compatible with A4988 motor drivers.
+
+
+## Motor Driver Selection – A4988
+### Selected Driver: A4988 Stepper Motor Driver
+A4988 is a stepper motor driver used to control the speed, direction and movement of stepper motors.
+
+The ESP32 cannot directly supply the current required by the stepper motors. Therefore, we use A4988 drivers between the ESP32 and the motors.
+
+A4988 Stepper Motor Driver – Technical Specifications
+
+| Parameter | Specification |
+|---|---|
+| Driver Model | A4988 |
+| Manufacturer | Allegro MicroSystems |
+| Motor Supply Voltage | 8–35 V |
+| Logic Supply Voltage | 3–5.5 V |
+| Maximum Output Current | Up to 2 A (with suitable cooling and PCB conditions) |
+| Recommended Current | Depends on motor rating, module design |
+| Microstepping | Full, 1/2, 1/4, 1/8, 1/16 |
+| Control Interface | STEP and DIR |
+| Protection | Overcurrent protection and thermal shutdown |
+
+_**Functions of A4988**_
+1. Controls stepper motor rotation.
+2. Controls motor direction.
+3. Controls motor speed through STEP pulses.
+4. Supports microstepping for smoother movement.
+5. Supplies the required motor current.
+
+_**Why A4988?**_
+- Affordable compared with many advanced stepper drivers.
+- Easily available.
+- Simple STEP/DIR control.
+- Compatible with ESP32.
+- Suitable for low-cost 3D printer prototypes.
+
+### Power Supply Selection
+
+Selected Power Supply: 24 V DC
+A power supply provides the electrical energy required to operate the stepper motors through the motor drivers.
+
+Power Supply – Technical Specifications
+
+| Parameter | Specification |
+|---|---|
+| Supply Type | SMPS (Switched Mode Power Supply) |
+| Output Voltage | 24 V DC |
+| Input Voltage | 230 V AC (Nominal Indian mains supply) |
+| Output Current | Selected according to the combined motor and system power requirements |
+| Application | Supplies power to all four A4988 motor drivers |
+
+
+Why 24 V?
+1. Provides suitable voltage for A4988 motor drivers.
+2. Supports stepper motor operation.
+3. Provides a common supply for all three motor drivers.
+4. Suitable for low-cost 3D printer electronics.
+Note: The ESP32 must not be powered directly from 24 V. Use a suitable regulated 5 V supply or its USB input. Connect the ESP32 and motor-driver logic grounds appropriately.
+
+Block Diagram
+
+
+              24V DC POWER SUPPLY
+                       |
+             +---------+---------+
+             |         |         |
+          A4988      A4988     A4988
+          Driver     Driver    Driver
+             |         |         |
+          NEMA 17   NEMA 17   NEMA 17
+             |         |         |
+           X-axis    Y-axis    Piston
+                       ^
+                       |
+                 ESP32 DEVKIT
+                       |
+                +------+------+
+                |             |
+             LCD Display   Limit Switches
+
