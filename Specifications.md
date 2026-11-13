@@ -169,3 +169,57 @@ Block Diagram
                 |             |
              LCD Display   Limit Switches
 
+
+### Motor Driver Connections
+Each A4988 driver has two main sides:
+- Logic side: Connects to ESP32.
+- Motor side: Connects to the stepper motor and power supply.
+
+### A4988 Motor Driver – Pin Connections
+
+| A4988 Pin | Connection | Purpose |
+|---|---|---|
+| VMOT | 24 V positive | Motor power supply |
+| GND (Motor) | Power supply negative | Motor power ground |
+| VDD | ESP32 3.3 V | Logic power supply |
+| GND (Logic) | ESP32 GND | Logic ground |
+| STEP | ESP32 GPIO | Controls motor steps |
+| DIR | ESP32 GPIO | Controls motor direction |
+| ENABLE | ESP32 GPIO or GND | Enables motor driver (active LOW) |
+| RESET | Connected to SLEEP | Enables normal operation |
+| SLEEP | Connected to RESET | Enables normal operation |
+| MS1 | GPIO or GND | Microstep selection |
+| MS2 | GPIO or GND | Microstep selection |
+| MS3 | GPIO or GND | Microstep selection |
+| 1A, 1B, 2A, 2B | Stepper motor wires | Motor coil connections |
+
+
+
+
+### Microstepping Selection – A4988 Driver
+
+Microstepping divides each full step of a stepper motor into smaller steps. It helps provide smoother motor movement and better positioning.
+Our selected NEMA 17 stepper motor has a step angle of 1.8° and 200 full steps per revolution.
+
+Steps per Revolution
+
+| Microstepping | Steps per Revolution |
+|---|---:|
+| Full Step | 200 |
+| Half Step | 400 |
+| 1/4 Step | 800 |
+| 1/8 Step | 1600 |
+| 1/16 Step | 3200 |
+
+For our initial prototype, we will use **1/16 microstepping** and adjust it according to the motor's performance.
+
+#### A4988 Microstep Pin Configuration
+
+| MS1 | MS2 | MS3 | Microstep |
+|---|---|---|---|
+| LOW | LOW | LOW | Full Step |
+| HIGH | LOW | LOW | 1/2 Step |
+| LOW | HIGH | LOW | 1/4 Step |
+| HIGH | HIGH | LOW | 1/8 Step |
+| HIGH | HIGH | HIGH | 1/16 Step |
+
