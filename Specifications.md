@@ -39,3 +39,32 @@ We selected NEMA 17 because it is commonly used in 3D printers and CNC machines.
 | Number of Wires | 4 |
 | Operating System | Two-phase |
 
+
+
+### 4.Application of Stepper Motors in Our Printer
+
+We require four stepper motors for our piston-based air-dry clay 3D printer.
+
+| Motor | Axis | Quantity | Function |
+|---|---|---:|---|
+| Motor 1 | X-axis | 1 | Moves the printing bed horizontally. |
+| Motor 2 | Y-axis | 1 | Moves the printing mechanism horizontally. |
+| Motor 3 | Z-axis | 1 | Drives the piston to push clay through the syringe. |
+| Motor 4 | Z-axis | 1 | Drives a second piston-support screw to maintain balanced movement. |
+| **Total** | | **4** | |
+
+
+
+### ESP32 DevKit V1 – Technical Specifications
+
+| Specification | Details |
+|---|---|
+| Board | ESP32 DevKit V1 |
+| Microcontroller | ESP32-WROOM-32 |
+| Processor | Dual-core |
+| Clock Speed | Up to 240 MHz |
+| Operating Logic Voltage | 3.3 V |
+| Wi-Fi | Yes |
+| Bluetooth | Yes |
+| Programming Software | Arduino IDE |
+| USB Connection | Micro USB or USB-C, depending on board version |
